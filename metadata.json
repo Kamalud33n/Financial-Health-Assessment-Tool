@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SME Financial Health Pulse",
+  "description": "An AI-powered financial health assessment platform for SMEs providing credit scores, risk analysis, cost optimization, and industry benchmarking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
